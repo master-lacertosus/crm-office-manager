@@ -7,6 +7,19 @@ diventa una **Release «Update»** su GitHub (regole in
 [Keep a Changelog](https://keepachangelog.com/it/), con date al posto delle
 versioni (fase pre-1.0).
 
+## 2026-12-02
+
+### Sicurezza
+- **Next.js da 16.4.2 a 16.4.6.** Per la 16.4.2 sono uscite nuove
+  vulnerabilità, e Next.js se ne accorge da solo: la build da zero si fermava
+  con un errore di sicurezza finché non si aggiornava. Le correzioni sono
+  nella 16.4.6.
+- Chiuse anche le segnalazioni sulle librerie indirette (`body-parser`,
+  `hono`, `minimatch`) e portato ESLint alla 10.16. Il controllo delle
+  dipendenze non trova più nessuna vulnerabilità, né in produzione né negli
+  strumenti di sviluppo. Nessuna migrazione, nessun cambiamento visibile:
+  i 28 controlli di `npm run verify` passano tutti, build da zero inclusa.
+
 ## 2026-10-20 (strumenti)
 
 ### Cambiato
